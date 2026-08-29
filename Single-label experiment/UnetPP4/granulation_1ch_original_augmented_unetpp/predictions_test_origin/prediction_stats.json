@@ -1,0 +1,18 @@
+{
+  "model_type": "UNet++",
+  "model_path": "./drive/MyDrive/糖尿病/新訓練/單一標籤實驗/UnetPP4/granulation_1ch_original_augmented_unetpp/best_model_weights.keras",
+  "output_channels": 1,
+  "threshold": 0.3,
+  "prediction_mode": "single_channel",
+  "deep_supervision": false,
+  "total_images": 52,
+  "success": 52,
+  "failed": 0,
+  "input_size": [
+    1024,
+    1024
+  ],
+  "class_mapping": {
+    "0": "granulation"
+  }
+}

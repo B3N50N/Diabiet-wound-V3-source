@@ -1,0 +1,18 @@
+{
+  "evaluation_mode": "single_channel",
+  "target_class": "granulation",
+  "threshold": 0.3,
+  "model_complexity": {
+    "parameters_m": 1.001057,
+    "macs_g": 16.459497472,
+    "flops_g": 32.918994944,
+    "inference_time_ms": 70.89083909988403
+  },
+  "total_images": 52,
+  "avg_metrics": {
+    "IOU": 0.5098142254402147,
+    "F1": 0.6507269196568288,
+    "Precision": 0.6680929185322549,
+    "Recall": 0.7570712408120006
+  }
+}

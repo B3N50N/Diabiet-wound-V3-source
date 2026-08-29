@@ -1,0 +1,19 @@
+{
+  "model_type": "UNet++",
+  "deep_supervision": false,
+  "evaluation_mode": "single_channel",
+  "target_class": "wound_bed",
+  "threshold": 0.3,
+  "model_complexity": {
+    "parameters_m": 0.520513,
+    "flops_g": 330.444046336,
+    "inference_time_ms": 92.42924213409424
+  },
+  "total_images": 52,
+  "avg_metrics": {
+    "IOU": 0.6026126362910643,
+    "F1": 0.7353596826084604,
+    "Precision": 0.7159951401448948,
+    "Recall": 0.8051047234288446
+  }
+}

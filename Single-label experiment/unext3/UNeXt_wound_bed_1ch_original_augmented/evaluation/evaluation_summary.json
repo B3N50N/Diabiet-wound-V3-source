@@ -1,0 +1,18 @@
+{
+  "evaluation_mode": "single_channel",
+  "target_class": "wound_bed",
+  "threshold": 0.3,
+  "model_complexity": {
+    "parameters_m": 0.251489,
+    "macs_g": 10.504634368,
+    "flops_g": 21.009268736,
+    "inference_time_ms": 77.05124378204346
+  },
+  "total_images": 52,
+  "avg_metrics": {
+    "IOU": 0.6433517723431673,
+    "F1": 0.768168262735283,
+    "Precision": 0.7565378520953067,
+    "Recall": 0.8318674826461409
+  }
+}

@@ -1,0 +1,378 @@
+========= Single Channel Model Evaluation Results =========
+Total Images: 52
+Parameters(M): 5.11
+FLOPs(G): 127.51
+Inference Time(ms): 101.18
+Threshold: 0.3
+
+Average Metrics:
+  IOU: 0.7369
+  F1: 0.8380
+  Precision: 0.8138
+  Recall: 0.8945
+
+========= Individual Image Results =========
+
+12F01B 2230910  20230804.jpeg:
+  Inference Time(ms): 106.62
+  IOU: 0.4866
+  F1: 0.6547
+  Precision: 0.7598
+  Recall: 0.5751
+
+12F01B 2230910 20230630.jpeg:
+  Inference Time(ms): 103.83
+  IOU: 0.6918
+  F1: 0.8178
+  Precision: 0.9346
+  Recall: 0.7270
+
+12F09C 20546108  20250402_091354.jpeg:
+  Inference Time(ms): 109.74
+  IOU: 0.6092
+  F1: 0.7572
+  Precision: 0.6103
+  Recall: 0.9971
+
+12F09C 20546108 20250506.jpeg:
+  Inference Time(ms): 104.80
+  IOU: 0.8444
+  F1: 0.9156
+  Precision: 0.8456
+  Recall: 0.9982
+
+12F19B  9663962 20220412.jpeg:
+  Inference Time(ms): 99.83
+  IOU: 0.6619
+  F1: 0.7965
+  Precision: 0.8944
+  Recall: 0.7180
+
+12F19B 9663962 20220317.jpeg:
+  Inference Time(ms): 136.70
+  IOU: 0.6932
+  F1: 0.8188
+  Precision: 0.7071
+  Recall: 0.9725
+
+12F21B 2230910  20230517.jpeg:
+  Inference Time(ms): 98.72
+  IOU: 0.7639
+  F1: 0.8661
+  Precision: 0.9816
+  Recall: 0.7750
+
+12F23B 9663962 20201005.jpeg:
+  Inference Time(ms): 126.62
+  IOU: 0.3865
+  F1: 0.5575
+  Precision: 0.4219
+  Recall: 0.8214
+
+A_20230706_017.jpg:
+  Inference Time(ms): 133.70
+  IOU: 0.7897
+  F1: 0.8825
+  Precision: 0.8453
+  Recall: 0.9231
+
+B013_20230720_DMF022_02_merged_GT_edited_H.jpeg:
+  Inference Time(ms): 127.19
+  IOU: 0.8757
+  F1: 0.9338
+  Precision: 0.8783
+  Recall: 0.9967
+
+B015_20230803_DMF022_04.jpg:
+  Inference Time(ms): 129.65
+  IOU: 0.8520
+  F1: 0.9201
+  Precision: 0.9362
+  Recall: 0.9045
+
+B015_20230803_DMF022_04_GT_M.jpeg:
+  Inference Time(ms): 128.15
+  IOU: 0.8931
+  F1: 0.9435
+  Precision: 0.9103
+  Recall: 0.9792
+
+B023_20230829_DMF029_04.jpg:
+  Inference Time(ms): 120.71
+  IOU: 0.7708
+  F1: 0.8706
+  Precision: 0.9483
+  Recall: 0.8047
+
+B033_20231024_DMF037_02.jpg:
+  Inference Time(ms): 100.07
+  IOU: 0.8887
+  F1: 0.9411
+  Precision: 0.9433
+  Recall: 0.9389
+
+B069_20231219_DMF045_02.jpg:
+  Inference Time(ms): 104.16
+  IOU: 0.5974
+  F1: 0.7480
+  Precision: 0.9760
+  Recall: 0.6063
+
+B070_20231219_DMF046_03.jpg:
+  Inference Time(ms): 100.26
+  IOU: 0.7752
+  F1: 0.8734
+  Precision: 0.9633
+  Recall: 0.7988
+
+B071_20231219_DMF059_01.jpg:
+  Inference Time(ms): 106.25
+  IOU: 0.5380
+  F1: 0.6996
+  Precision: 0.8829
+  Recall: 0.5793
+
+B072_20231219_DMF048_01.jpg:
+  Inference Time(ms): 104.84
+  IOU: 0.8215
+  F1: 0.9020
+  Precision: 0.8928
+  Recall: 0.9113
+
+B073_20231219_DMF048_02.jpg:
+  Inference Time(ms): 97.76
+  IOU: 0.7560
+  F1: 0.8611
+  Precision: 0.7747
+  Recall: 0.9691
+
+B074_20231219_DMF053_01.jpg:
+  Inference Time(ms): 99.98
+  IOU: 0.3050
+  F1: 0.4675
+  Precision: 0.3113
+  Recall: 0.9379
+
+B075_20231219_DMF050_01.jpg:
+  Inference Time(ms): 104.32
+  IOU: 0.8813
+  F1: 0.9369
+  Precision: 0.9098
+  Recall: 0.9657
+
+B076_20231219_DMF050_02.jpg:
+  Inference Time(ms): 104.80
+  IOU: 0.8137
+  F1: 0.8973
+  Precision: 0.8254
+  Recall: 0.9829
+
+B077_20231219_DMF052_01.jpg:
+  Inference Time(ms): 111.41
+  IOU: 0.7211
+  F1: 0.8379
+  Precision: 0.8321
+  Recall: 0.8438
+
+B078_20231221_DMF038_02.jpg:
+  Inference Time(ms): 105.60
+  IOU: 0.9196
+  F1: 0.9581
+  Precision: 0.9642
+  Recall: 0.9521
+
+B079_20231221_DMF057_01.jpg:
+  Inference Time(ms): 103.90
+  IOU: 0.8984
+  F1: 0.9465
+  Precision: 0.9536
+  Recall: 0.9394
+
+B080_20231221_DMF057_02.jpg:
+  Inference Time(ms): 103.54
+  IOU: 0.8027
+  F1: 0.8905
+  Precision: 0.8133
+  Recall: 0.9840
+
+B081_20231225_DMF034_03.jpg:
+  Inference Time(ms): 101.58
+  IOU: 0.8163
+  F1: 0.8989
+  Precision: 0.9258
+  Recall: 0.8734
+
+B082_20231226_DMF049_03.jpg:
+  Inference Time(ms): 102.99
+  IOU: 0.6168
+  F1: 0.7630
+  Precision: 0.7862
+  Recall: 0.7411
+
+B083_20231226_DMF057_03.jpg:
+  Inference Time(ms): 104.37
+  IOU: 0.8281
+  F1: 0.9059
+  Precision: 0.8306
+  Recall: 0.9962
+
+B086_20231226_DMF059_02.jpg:
+  Inference Time(ms): 106.75
+  IOU: 0.9009
+  F1: 0.9479
+  Precision: 0.9505
+  Recall: 0.9453
+
+B087_20231226_DMF059_03.jpg:
+  Inference Time(ms): 104.61
+  IOU: 0.9129
+  F1: 0.9545
+  Precision: 0.9466
+  Recall: 0.9625
+
+B088_20240102_DMF057_04.jpg:
+  Inference Time(ms): 106.87
+  IOU: 0.8717
+  F1: 0.9314
+  Precision: 0.8763
+  Recall: 0.9940
+
+B089_20240104_DMF066_01.jpg:
+  Inference Time(ms): 161.35
+  IOU: 0.8511
+  F1: 0.9195
+  Precision: 0.9050
+  Recall: 0.9346
+
+B090_20240104_DMF066_02.jpg:
+  Inference Time(ms): 100.51
+  IOU: 0.9402
+  F1: 0.9692
+  Precision: 0.9852
+  Recall: 0.9537
+
+B091_20240104_DMF062_01.jpg:
+  Inference Time(ms): 102.49
+  IOU: 0.5456
+  F1: 0.7060
+  Precision: 0.5652
+  Recall: 0.9401
+
+B092_20240104_DMF056_02.jpg:
+  Inference Time(ms): 132.27
+  IOU: 0.7734
+  F1: 0.8722
+  Precision: 0.7738
+  Recall: 0.9992
+
+B093_20240104_DMF064_01.jpg:
+  Inference Time(ms): 105.01
+  IOU: 0.7424
+  F1: 0.8521
+  Precision: 0.8836
+  Recall: 0.8229
+
+B094_20240104_DMF062_02.jpg:
+  Inference Time(ms): 101.21
+  IOU: 0.8079
+  F1: 0.8937
+  Precision: 0.8260
+  Recall: 0.9736
+
+B096_20240109_DMF065_01.jpg:
+  Inference Time(ms): 102.96
+  IOU: 0.8808
+  F1: 0.9366
+  Precision: 0.9296
+  Recall: 0.9438
+
+B097_20240109_DMF065_02.jpg:
+  Inference Time(ms): 103.98
+  IOU: 0.5709
+  F1: 0.7269
+  Precision: 0.5894
+  Recall: 0.9480
+
+B098_20240109_DMF068_01.jpg:
+  Inference Time(ms): 99.19
+  IOU: 0.7311
+  F1: 0.8447
+  Precision: 0.7376
+  Recall: 0.9881
+
+B099_20240109_DMF064_02.jpg:
+  Inference Time(ms): 111.96
+  IOU: 0.3564
+  F1: 0.5256
+  Precision: 0.3907
+  Recall: 0.8025
+
+B100_20240109_DMF062_03.jpg:
+  Inference Time(ms): 101.57
+  IOU: 0.7772
+  F1: 0.8746
+  Precision: 0.8323
+  Recall: 0.9215
+
+B101_20240109_DMF062_04.jpg:
+  Inference Time(ms): 103.62
+  IOU: 0.4846
+  F1: 0.6528
+  Precision: 0.5133
+  Recall: 0.8964
+
+B102_20240109_DMF057_05.jpg:
+  Inference Time(ms): 101.03
+  IOU: 0.8896
+  F1: 0.9416
+  Precision: 0.8995
+  Recall: 0.9878
+
+B103_20240109_DMF066_03.jpg:
+  Inference Time(ms): 97.94
+  IOU: 0.8136
+  F1: 0.8972
+  Precision: 0.8661
+  Recall: 0.9307
+
+B104_20240123_DMF067_01.jpg:
+  Inference Time(ms): 96.48
+  IOU: 0.8334
+  F1: 0.9091
+  Precision: 0.8884
+  Recall: 0.9308
+
+B105_20240123_DMF064_03.jpg:
+  Inference Time(ms): 99.55
+  IOU: 0.7585
+  F1: 0.8627
+  Precision: 0.8856
+  Recall: 0.8410
+
+B107_20240125_DMF064_04.jpg:
+  Inference Time(ms): 100.70
+  IOU: 0.4574
+  F1: 0.6277
+  Precision: 0.4682
+  Recall: 0.9517
+
+B108_20240102_DMF064_05.jpg:
+  Inference Time(ms): 100.62
+  IOU: 0.8238
+  F1: 0.9034
+  Precision: 0.8999
+  Recall: 0.9069
+
+B110_20231209_DMF060_01.jpg:
+  Inference Time(ms): 107.78
+  IOU: 0.7424
+  F1: 0.8521
+  Precision: 0.8337
+  Recall: 0.8715
+
+OPDFU 20546108 20250724_125812.jpeg:
+  Inference Time(ms): 98.64
+  IOU: 0.5559
+  F1: 0.7146
+  Precision: 0.6143
+  Recall: 0.8538

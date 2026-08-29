@@ -1,0 +1,18 @@
+{
+  "model_type": "UNet++",
+  "deep_supervision": false,
+  "evaluation_mode": "single_channel",
+  "threshold": 0.3,
+  "model_complexity": {
+    "parameters_m": 9.170625,
+    "flops_g": 1281970.092900352,
+    "inference_time_ms": 126.91108703613281
+  },
+  "total_images": 52,
+  "avg_metrics": {
+    "IOU": 0.5286790053841565,
+    "F1": 0.6560400972278276,
+    "Precision": 0.9005822941151099,
+    "Recall": 0.5620224712553971
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "model": "UNeXt",
+  "model_version": "official-equivalent (verified 1.47M / 0.57 GFLOPs on the paper reference config)",
+  "target": "granulation",
+  "output_channels": 1,
+  "class_names": [
+    "Granulation"
+  ],
+  "input_size": [
+    1024,
+    1024
+  ],
+  "use_original_data": true,
+  "use_augmented_data": true,
+  "total_images": 553,
+  "train_samples": 512,
+  "val_samples": 41,
+  "train_batches": 128,
+  "val_batches": 11,
+  "epochs_configured": 99999,
+  "epochs_run": 72,
+  "batch_size": 4,
+  "loss_function": "Combined Loss (BCE + Dice)",
+  "optimizer": "Adam",
+  "learning_rate": 0.0001,
+  "activation": "sigmoid",
+  "architecture": {
+    "depth": 4,
+    "ladder": "large",
+    "conv_channels": [
+      32,
+      64
+    ],
+    "mlp_channels": [
+      128,
+      256
+    ],
+    "stages": "2 Conv + 2 Tok-MLP (Encoder) | 2 Tok-MLP + 2 Conv (Decoder)",
+    "mlp_ratio": 1,
+    "shift_size": 5,
+    "tokenization": "OverlapPatchEmbed, Conv2D kernel=3 stride=2",
+    "mlp_projections": "Dense (nn.Linear equivalent)",
+    "skip_connection": "add",
+    "positional_encoding": "DWConv",
+    "normalization": "LayerNorm (MLP stage), BatchNorm (Conv stage)",
+    "total_params": 1001057
+  }
+}

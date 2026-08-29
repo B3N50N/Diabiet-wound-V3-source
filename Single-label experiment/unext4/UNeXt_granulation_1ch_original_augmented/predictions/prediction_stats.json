@@ -1,0 +1,18 @@
+{
+  "model_path": "D:\\Diabiet\\Single-label experiment 2\\V3\\unext4\\UNeXt_granulation_1ch_original_augmented\\best_model_weights.keras",
+  "output_channels": 1,
+  "threshold": 0.3,
+  "target_class": "granulation",
+  "model_type": "single_channel",
+  "total_images": 52,
+  "success": 52,
+  "failed": 0,
+  "input_size": [
+    1024,
+    1024
+  ],
+  "class_mapping": {
+    "0": "wound_bed",
+    "1": "granulation"
+  }
+}

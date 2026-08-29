@@ -1,0 +1,21 @@
+{
+  "model_type": "ResUNet_5Layer",
+  "target": "wound_bed",
+  "output_channels": 1,
+  "class_names": [
+    "Wound_Bed"
+  ],
+  "input_size": [
+    1024,
+    1024
+  ],
+  "use_original_data": true,
+  "use_augmented_data": true,
+  "total_images": 553,
+  "train_batches": 128,
+  "val_batches": 10,
+  "epochs": 99999,
+  "batch_size": 4,
+  "loss_function": "Combined Loss (BCE + Dice)",
+  "activation": "sigmoid"
+}
