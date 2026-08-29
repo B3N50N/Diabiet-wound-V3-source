@@ -1,0 +1,36 @@
+{
+  "model_type": "DeepLabV3",
+  "backbone": "ResNet50",
+  "evaluation_mode": "multi_label",
+  "prediction_method": "independent_sigmoid_with_threshold",
+  "threshold": 0.3,
+  "model_complexity": {
+    "parameters_m": 16.525698,
+    "flops_g": 402.726551552,
+    "inference_time_ms": 76.27972602844238
+  },
+  "results_by_class": {
+    "wound_bed": {
+      "channel_id": 0,
+      "total_images": 52,
+      "avg_metrics": {
+        "IOU": 0.7474995238425499,
+        "Dice": 0.8436742330592577,
+        "F1": 0.8436742330592577,
+        "Precision": 0.8133609699637614,
+        "Recall": 0.9096846215992002
+      }
+    },
+    "granulation": {
+      "channel_id": 1,
+      "total_images": 52,
+      "avg_metrics": {
+        "IOU": 0.5546424809402185,
+        "Dice": 0.6908687542135868,
+        "F1": 0.6908687542135868,
+        "Precision": 0.6843051577718197,
+        "Recall": 0.7832332123569211
+      }
+    }
+  }
+}

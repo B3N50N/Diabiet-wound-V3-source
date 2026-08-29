@@ -1,0 +1,34 @@
+{
+  "model_type": "UNet++",
+  "deep_supervision": false,
+  "evaluation_mode": "multi_label",
+  "prediction_method": "independent_sigmoid_with_threshold",
+  "threshold": 0.3,
+  "model_complexity": {
+    "parameters_m": 0.520546,
+    "flops_g": 330.5111552,
+    "inference_time_ms": 96.80524826049805
+  },
+  "results_by_class": {
+    "wound_bed": {
+      "channel_id": 0,
+      "total_images": 52,
+      "avg_metrics": {
+        "IOU": 0.6595099628203014,
+        "F1": 0.7815071379368068,
+        "Precision": 0.7364716226934912,
+        "Recall": 0.8629709066031672
+      }
+    },
+    "granulation": {
+      "channel_id": 1,
+      "total_images": 52,
+      "avg_metrics": {
+        "IOU": 0.5159091695414308,
+        "F1": 0.6587536440257022,
+        "Precision": 0.629507824686949,
+        "Recall": 0.791827298002939
+      }
+    }
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "evaluation_mode": "multi_label",
+  "prediction_method": "independent_sigmoid_with_threshold",
+  "threshold": 0.3,
+  "model_complexity": {
+    "parameters_m": 8.295234,
+    "flops_g": 476.741369856,
+    "inference_time_ms": 97.39226818084717
+  },
+  "results_by_class": {
+    "wound_bed": {
+      "channel_id": 0,
+      "total_images": 52,
+      "avg_metrics": {
+        "IOU": 0.7714384487386583,
+        "F1": 0.8610824100313468,
+        "Precision": 0.8334767604148846,
+        "Recall": 0.9171442420645152
+      }
+    },
+    "granulation": {
+      "channel_id": 1,
+      "total_images": 52,
+      "avg_metrics": {
+        "IOU": 0.5463928602250644,
+        "F1": 0.6859247627944919,
+        "Precision": 0.6504617633384492,
+        "Recall": 0.8389191785232588
+      }
+    }
+  }
+}

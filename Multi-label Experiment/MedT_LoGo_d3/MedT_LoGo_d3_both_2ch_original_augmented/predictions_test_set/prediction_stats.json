@@ -1,0 +1,18 @@
+{
+  "model_path": "./drive/MyDrive/糖尿病/新訓練/多標籤實驗/MedT_LoGo_d3/MedT_LoGo_d3_both_2ch_original_augmented/best_model_weights.keras",
+  "output_channels": 2,
+  "threshold": 0.3,
+  "model_type": "MedT-LoGo",
+  "prediction_mode": "multi_label",
+  "total_images": 52,
+  "success": 52,
+  "failed": 0,
+  "input_size": [
+    1024,
+    1024
+  ],
+  "class_mapping": {
+    "0": "wound_bed",
+    "1": "granulation"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "model_type": "DeepLabV3",
+  "backbone": "ResNet50",
+  "model_path": "D:\\Diabiet\\Multi-label Experiment 2\\V2/Deeplabv3\\both_2ch_original_augmented\\best_model_weights.keras",
+  "output_channels": 2,
+  "threshold": 0.3,
+  "prediction_mode": "multi_label",
+  "total_images": 43,
+  "success": 43,
+  "failed": 0,
+  "input_size": [
+    1024,
+    1024
+  ],
+  "class_mapping": {
+    "0": "wound_bed",
+    "1": "granulation"
+  }
+}

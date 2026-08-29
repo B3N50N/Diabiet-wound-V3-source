@@ -1,0 +1,18 @@
+{
+  "model_path": "D:\\Diabiet\\Multi-label Experiment 2/V3\\unext5\\UNeXt_both_2ch_original_augmented\\best_model_weights.keras",
+  "output_channels": 2,
+  "threshold": 0.3,
+  "target_class": null,
+  "model_type": "multi_label",
+  "total_images": 52,
+  "success": 52,
+  "failed": 0,
+  "input_size": [
+    1024,
+    1024
+  ],
+  "class_mapping": {
+    "0": "wound_bed",
+    "1": "granulation"
+  }
+}

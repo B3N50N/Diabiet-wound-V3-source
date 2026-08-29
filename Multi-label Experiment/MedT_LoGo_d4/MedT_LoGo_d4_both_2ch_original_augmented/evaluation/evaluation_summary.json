@@ -1,0 +1,33 @@
+{
+  "model_type": "MedT-LoGo",
+  "evaluation_mode": "multi_label",
+  "prediction_method": "independent_sigmoid_with_threshold",
+  "threshold": 0.3,
+  "model_complexity": {
+    "parameters_m": 3.975346,
+    "flops_g_approx": 49.752834048,
+    "inference_time_ms": 117.11000680923462
+  },
+  "results_by_class": {
+    "wound_bed": {
+      "channel_id": 0,
+      "total_images": 52,
+      "avg_metrics": {
+        "IOU": 0.7339346989841729,
+        "F1": 0.8297611134805649,
+        "Precision": 0.7896679103072052,
+        "Recall": 0.914734457616732
+      }
+    },
+    "granulation": {
+      "channel_id": 1,
+      "total_images": 52,
+      "avg_metrics": {
+        "IOU": 0.5251947910274236,
+        "F1": 0.6643046561000074,
+        "Precision": 0.633239014507659,
+        "Recall": 0.8194194355363904
+      }
+    }
+  }
+}
