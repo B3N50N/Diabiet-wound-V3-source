@@ -1,111 +1,126 @@
 ========================================================================
 
 ========================================================================
-1. 專案資料夾結構 (Folder Structure)
-2. 核心程式碼說明 (Python Scripts)
-3. 使用與運行指南 (Usage Guide)
-
+1. Folder Structure
+2. Python Scripts
+3. Usage Guide
 ------------------------------------------------------------------------
-1. 專案資料夾結構
+1. Folder Structure
 ------------------------------------------------------------------------
+📁 training_set/                  # traning dataset (with each version data augmentation)
+   └── [augmentation_type]/       # augmentation_type
+       ├── images/                # original/augmentation image
+       ├── woundbed/              # Wound label (Wound Bed GT)
+       └── granulation/           # granulation label (Granulation GT)
 
-訓練集 training_set/ 底下會先分增強類型,包含 original(沒動過的原圖)、brightness、elastic、flip、histogram、mosaic、perspective、rotation、zoom 這幾種。每一種增強類型的資料夾裡面,固定都是三個子資料夾:images/ 放輸入影像,woundbed/ 放傷口床標籤,granulation/ 放肉芽組織標籤。
-
-驗證集 validation_set/ 結構跟訓練集一樣,只是底下只有 original/ 這一組——驗證集刻意不做增強,免得訓練跟驗證之間出現資料洩漏。
-
-測試集 test_set/ 就直接是 images/、woundbed/、granulation/ 三個資料夾,沒有再多包一層。
-
-最後是兩個原始增強資料的來源資料夾:smart_augmented_dataset_aiselect_傷口床/ 和 smart_augmented_dataset_aiselect_肉芽組織/。這兩個是 training_set 和 validation_set 的上游,整理腳本會從這裡把資料撈過去。
-
-專案目錄結構已進行全面規範化，移除了所有中文路徑嵌套，並統一了原圖與標籤命名：
-
-📁 training_set/                  # 訓練集 (包含各種資料增強版本)
-   └── [augmentation_type]/       # 增強類型 
-       ├── images/                # 原始/增強後的輸入影像
-       ├── woundbed/              # 傷口床分割標籤 (Wound Bed GT)
-       └── granulation/           # 肉芽組織分割標籤 (Granulation GT)
-
-📁 validation_set/                # 驗證集 (僅包含原始影像)
+📁 validation_set/                # valitation dataset (only include original image)
    └── original/
-       ├── images/                # 驗證輸入影像
-       ├── woundbed/              # 驗證傷口床分割標籤
-       └── granulation/           # 驗證肉芽組織分割標籤
+       ├── images/                # validation image
+       ├── woundbed/              # Wound label
+       └── granulation/           # granulation label
 
-📁 test_set/                      # 標準測試集 (僅包含原始影像)
-   ├── images/                    # 測試輸入影像
-   ├── woundbed/                  # 測試傷口床標籤
-   └── granulation/               # 測試肉芽組織標籤
+📁 test_set/                      # Test dataset (only include original image)
+   ├── images/                    # Test image
+   ├── woundbed/                  # Wound label
+   └── granulation/               # granulation label
 
-📁 smart_augmented_dataset_aiselect_傷口床/   # 原始傷口床增強資料來源
-📁 smart_augmented_dataset_aiselect_肉芽組織/ # 原始肉芽組織增強資料來源
+📁 smart_augmented_dataset_aiselect_woundbed/   # Wound data augmentation source
+📁 smart_augmented_dataset_aiselect_granulation/ # granulation data augmentation source
 
+📁 Multi-label Experiment         # Evaluation of multi label model
+📁 Single-label experiment        # Evaluation of single label model
+📁 Ensemble_results
 
+📁 raw dataset                    # Raw data from coporate hospital
 
+Training dataset(training_set/): 
+	Under this dir, there is different kind of augmentation type(include original, brightness, elastic, flip, histogram, mosaic, perspective, rotation, zoom)
+	Each augmentation folder has 3 sub folder(each image have 2 kind of label):
+		imgae/: input image
+		woundbed/: wound label
+		granulation/: granulation label
+		
+Validation dataset(validation_set/):
+	same structure as training dataset, and only include original/:
+		P.S. the reason why only original are used, is because we don't want ?????
+		
+Test dataset(test_set/):
+	include only images/、woundbed/、granulation/
+	
+smart_augmented_dataset_aiselect_woundbed/ and smart_augmented_dataset_aiselect_granulation/ are source of traing dataset and validation dataset.
+
+Multi-label Experiment:
+	Multi label ->model train to output two result(woundbed and granulation) at  a time
+
+Single-label Experiment:
+	Single label -> model only outyput one kind(woundbed or granulation) of result at a time
+	
+Ensemble_results:
+	Merged result of evaluation
+	
+
+	
 
 
 ------------------------------------------------------------------------
-2. 核心程式碼說明
+2. Python Scripts
 ------------------------------------------------------------------------
 
-【資料集整理】
-* organize_dataset_v4.py
-  - 功能：將原始傷口床與肉芽組織資料集的資料清理並自動分類、複製到 training_set 與 validation_set，並將類別資料夾規範化。
+【unzip script】
+* python unzip_split.py   -since some model weight data are too large to upload to github, they are been slice to multiple zip file, this script will auto re-merge them 
 
-【模型訓練 (Training Scripts)】
-* Unet_train.py           - UNet 模型訓練
-* ResUNet_train.py        - ResUNet 模型訓練
-* UnetPP_train.py         - UNet++ 模型訓練 (支援 Deep Supervision)
-* unext_train.py          - UNeXt 模型訓練
-* DeeplabV3.py            - DeepLabV3 (Backbone: ResNet50) 模型訓練
-* MedT_teain_logo.py      - MedT (Medical Transformer / LoGo) 模型訓練
+【data process】
+* organize_dataset_v4.py  -re-structure dir structure for traning(better dir strcture for data loading process)
 
-【模型預測 (Prediction Scripts)】
-* Prediction.py           - 通用UNet與ResUNet模型預測
-* Unetpp_Prediction.py    - UNet++ 模型專用預測
-* unext_prediction.py     - UNeXt 模型專用預測
-* DeeplabV3_prediction.py - DeepLabV3 模型專用預測
-* MedT_prediction_logo.py - MedT LoGo 模型專用預測
-* 功能說明：載入訓練好的權重 (.keras)，讀取測試影像目錄下的圖片，進行前向傳播後，輸出二值化分割結果（0 或 255）。
+【 Training Scripts】
+* Unet_train.py           - UNet traning script
+* ResUNet_train.py        - ResUNet traning script
+* UnetPP_train.py         - UNet++  traning script (support Deep Supervision)
+* unext_train.py          - UNeXt traning script
+* DeeplabV3.py            - DeepLabV3 (Backbone: ResNet50) traning script
+* MedT_teain_logo.py      - MedT (Medical Transformer / LoGo) traning script
 
-【模型評估 (Evaluation Scripts)】
-* Evaluate.py             - 通用UNet與ResUNet分割模型評估
-* Unetpp_Evaluate.py      - UNet++ 模型專用評估
-* unext_evaluation.py     - UNeXt 模型專用評估
-* DeeplabV3_evaluate.py   - DeepLabV3 模型專用評估
-* MedT_evaluate_logo.py   - MedT LoGo 模型專用評估
-* 功能說明：載入模型並讀取測試影像與 Ground Truth 標籤，計算 IOU、F1-score (Dice)、Precision、Recall 等分割指標，並自動輸出 TXT 報告、CSV 詳細數據及 JSON 總結。
+【Inference Scripts】
+* Prediction.py           - inference for UNet and ResUNet
+* Unetpp_Prediction.py    - inference for UNet++
+* unext_prediction.py     - inference for UNeXt
+* DeeplabV3_prediction.py - inference for DeepLabV3
+* MedT_prediction_logo.py - inference for MedT LoGo
 
-【整合模型 (Ensemble Script)】
-* Ensemble.py
-  - 功能：將多個不同模型 (UNet, ResUNet, MedT, UNeXt, UNet++, DeepLabV3) 的預測結果進行集成融合。
+【Evaluation Scripts】
+* Evaluate.py             - evaluation for UNet and ResUNet
+* Unetpp_Evaluate.py      - evaluation for UNet++
+* unext_evaluation.py     - evaluation for UNeXt 
+* DeeplabV3_evaluate.py   - evaluation for DeepLabV3
+* MedT_evaluate_logo.py   - evaluation for MedT LoGo
+* Describtion：Evaluate for IOU、F1-score (Dice)、Precision、Recall, and generate report for txt, csv and json format
 
-------------------------------------------------------------------------
-3. 使用與運行指南
-------------------------------------------------------------------------
-
-
-
-Step 1: 模型訓練
-  開啟對應模型的訓練腳本 (例如 Unet_train.py)，確認路徑配置無誤後執行：
-  > python Unet_train.py
-  模型權重將會保存在對應實驗資料夾的 `best_model_weights.keras`。
-
-Step 2: 模型預測
-  確認 `test_data_path` 圖片路徑。例如：
-  - 標準測試集：r"D:\Diabiet\test_set\images"
-  執行預測：
-  > python DeeplabV3_prediction.py
-
-Step 3: 模型評估
-  以 `DeeplabV3_evaluate.py` 為例，確認 EVAL_CONFIG 中的路徑：
-  - 評估標準測試集時：
-    'test_data_path': r"D:\Diabiet\test_set\images"
-    'test_label_paths': {
-        'wound_bed': r"D:\Diabiet\test_set\woundbed",
-        'granulation': r"D:\Diabiet\test_set\granulation"
-    }
-  設定完成後執行：
-  > python DeeplabV3_evaluate.py
+【Ensemble Script】
+* Ensemble.py             - merge evaluation resulte of each model(UNet, ResUNet, MedT, UNeXt, UNet++, DeepLabV3)
 
 ------------------------------------------------------------------------
+3. Usage Guide
+------------------------------------------------------------------------
 
+step1. train model:
+	execute the training script
+	eg. > python Unet_train.py
+	weight will be auto save to matching folder: XXXXX_weights.keras
+	
+step2. inference:
+	confirm test dataset path:
+	eg. "D:\Diabiet\test_set\images"
+	exec: > python DeeplabV3_prediction.py
+	
+step3. evaluation:
+	using DeeplabV3_evaluate.py as example:
+	for evaluate test data set:
+		'test_data_path': r"D:\Diabiet\test_set\images"
+		'test_label_paths': {
+			'wound_bed': r"D:\Diabiet\test_set\woundbed",
+			'granulation': r"D:\Diabiet\test_set\granulation"
+		}
+	than exec: > python DeeplabV3_evaluate.py
+	
+------------------------------------------------------------------------
+	
