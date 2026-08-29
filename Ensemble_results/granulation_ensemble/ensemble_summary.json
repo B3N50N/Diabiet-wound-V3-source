@@ -1,0 +1,619 @@
+{
+  "strategy": "avg",
+  "threshold": 0.3,
+  "output_channels": 2,
+  "models": [
+    {
+      "name": "UNet_5L_both",
+      "path": "D:\\Diabiet\\Multi-label Experiment 2\\V2\\Unet5\\both_2ch_original_augmented\\best_model_weights.keras",
+      "weight": 1.0
+    },
+    {
+      "name": "ResUNet_4L_single",
+      "path": "D:\\Diabiet\\Single-label experiment 2\\V2\\resunet4\\granulation_1ch_original_augmented\\best_model_weights.keras",
+      "weight": 1.0
+    },
+    {
+      "name": "MedT_5L_both",
+      "path": "D:\\Diabiet\\Multi-label Experiment 2\\V2\\MedT_LoGo_d5\\MedT_LoGo_d5_both_2ch_original_augmented\\best_model_weights.h5",
+      "weight": 1.0
+    },
+    {
+      "name": "Unext_5L_single",
+      "path": "D:\\Diabiet\\Single-label experiment 2\\V2\\unext5\\UNeXt_granulation_1ch_original_augmented\\best_model_weights.keras",
+      "weight": 1.0
+    },
+    {
+      "name": "UNetPP_4L_both",
+      "path": "D:\\Diabiet\\Multi-label Experiment 2\\V2\\UnetPP4\\both_2ch_original_augmented_unetpp\\best_model_weights.keras",
+      "weight": 1.0
+    },
+    {
+      "name": "DeeplabV3_both",
+      "path": "D:\\Diabiet\\Multi-label Experiment 2\\V2\\Deeplabv3\\both_2ch_original_augmented\\best_model_weights.keras",
+      "weight": 1.0
+    }
+  ],
+  "avg_metrics": {
+    "granulation": {
+      "IOU": 0.575733041704973,
+      "F1": 0.7115837840592103,
+      "Precision": 0.6615025706806603,
+      "Recall": 0.8696501850425585
+    }
+  },
+  "per_image": [
+    {
+      "image": "12F01B 2230910  20230804.jpeg",
+      "metrics": {
+        "granulation": {
+          "IOU": 0.6540123220083339,
+          "F1": 0.7908191653786708,
+          "Precision": 0.6796397640933001,
+          "Recall": 0.945487471357824
+        }
+      }
+    },
+    {
+      "image": "12F01B 2230910 20230630.jpeg",
+      "metrics": {
+        "granulation": {
+          "IOU": 0.9246888941065978,
+          "F1": 0.9608710238189636,
+          "Precision": 0.9274108089014482,
+          "Recall": 0.9968360437891539
+        }
+      }
+    },
+    {
+      "image": "12F09C 20546108  20250402_091354.jpeg",
+      "metrics": {
+        "granulation": {
+          "IOU": 0.4414531152339284,
+          "F1": 0.61251123684628,
+          "Precision": 0.4414531152339284,
+          "Recall": 1.0
+        }
+      }
+    },
+    {
+      "image": "12F09C 20546108 20250506.jpeg",
+      "metrics": {
+        "granulation": {
+          "IOU": 0.6559762894806689,
+          "F1": 0.792253238947509,
+          "Precision": 0.6559762894806689,
+          "Recall": 1.0
+        }
+      }
+    },
+    {
+      "image": "12F19B  9663962 20220412.jpeg",
+      "metrics": {
+        "granulation": {
+          "IOU": 0.4751936706774353,
+          "F1": 0.6442458100558659,
+          "Precision": 0.4781358836862181,
+          "Recall": 0.9872160712247461
+        }
+      }
+    },
+    {
+      "image": "12F19B 9663962 20220317.jpeg",
+      "metrics": {
+        "granulation": {
+          "IOU": 0.2869405783815318,
+          "F1": 0.4459266934334931,
+          "Precision": 0.2869405783815318,
+          "Recall": 1.0
+        }
+      }
+    },
+    {
+      "image": "12F21B 2230910  20230517.jpeg",
+      "metrics": {
+        "granulation": {
+          "IOU": 0.85479605813865,
+          "F1": 0.9217143355334348,
+          "Precision": 0.862665476293331,
+          "Recall": 0.9894408843672238
+        }
+      }
+    },
+    {
+      "image": "12F23B 9663962 20201005.jpeg",
+      "metrics": {
+        "granulation": {
+          "IOU": 0.19926572310311802,
+          "F1": 0.3323128798970673,
+          "Precision": 0.20024596299860978,
+          "Recall": 0.9760229345843107
+        }
+      }
+    },
+    {
+      "image": "A_20230706_017.jpg",
+      "metrics": {
+        "granulation": {
+          "IOU": 0.5468918070993187,
+          "F1": 0.7070847548476353,
+          "Precision": 0.8631504487377868,
+          "Recall": 0.5988136352204344
+        }
+      }
+    },
+    {
+      "image": "B013_20230720_DMF022_02_merged_GT_edited_H.jpeg",
+      "metrics": {
+        "granulation": {
+          "IOU": 0.29625831950632936,
+          "F1": 0.4570976556881921,
+          "Precision": 0.36751543745230003,
+          "Recall": 0.6044273705830893
+        }
+      }
+    },
+    {
+      "image": "B015_20230803_DMF022_04.jpg",
+      "metrics": {
+        "granulation": {
+          "IOU": 0.5432587125146405,
+          "F1": 0.7040410115416559,
+          "Precision": 0.8993232119992683,
+          "Recall": 0.5784371396974046
+        }
+      }
+    },
+    {
+      "image": "B015_20230803_DMF022_04_GT_M.jpeg",
+      "metrics": {
+        "granulation": {
+          "IOU": 0.6031932253282282,
+          "F1": 0.7524897383529474,
+          "Precision": 0.720550388584533,
+          "Recall": 0.7873919278265833
+        }
+      }
+    },
+    {
+      "image": "B023_20230829_DMF029_04.jpg",
+      "metrics": {
+        "granulation": {
+          "IOU": 0.8933677193323926,
+          "F1": 0.9436811562916019,
+          "Precision": 0.9309858726407919,
+          "Recall": 0.9567274622199062
+        }
+      }
+    },
+    {
+      "image": "B033_20231024_DMF037_02.jpg",
+      "metrics": {
+        "granulation": {
+          "IOU": 0.6130641949554333,
+          "F1": 0.760123740732304,
+          "Precision": 0.642569632519194,
+          "Recall": 0.9303199812939547
+        }
+      }
+    },
+    {
+      "image": "B069_20231219_DMF045_02.jpg",
+      "metrics": {
+        "granulation": {
+          "IOU": 0.5773688277024654,
+          "F1": 0.7320657256089416,
+          "Precision": 0.5947471239418276,
+          "Recall": 0.951829550717925
+        }
+      }
+    },
+    {
+      "image": "B070_20231219_DMF046_03.jpg",
+      "metrics": {
+        "granulation": {
+          "IOU": 0.6423653300931551,
+          "F1": 0.7822441430332924,
+          "Precision": 0.6639316811788346,
+          "Recall": 0.9518665226263354
+        }
+      }
+    },
+    {
+      "image": "B071_20231219_DMF059_01.jpg",
+      "metrics": {
+        "granulation": {
+          "IOU": 0.46607874453162973,
+          "F1": 0.6358167953393645,
+          "Precision": 0.7839289885540761,
+          "Recall": 0.5347781053302526
+        }
+      }
+    },
+    {
+      "image": "B072_20231219_DMF048_01.jpg",
+      "metrics": {
+        "granulation": {
+          "IOU": 0.7630591324412853,
+          "F1": 0.8656080994682092,
+          "Precision": 0.7925619834710744,
+          "Recall": 0.9534856745157174
+        }
+      }
+    },
+    {
+      "image": "B073_20231219_DMF048_02.jpg",
+      "metrics": {
+        "granulation": {
+          "IOU": 0.4726485946952637,
+          "F1": 0.641902754530614,
+          "Precision": 0.4726485946952637,
+          "Recall": 1.0
+        }
+      }
+    },
+    {
+      "image": "B074_20231219_DMF053_01.jpg",
+      "metrics": {
+        "granulation": {
+          "IOU": 0.45009663169519604,
+          "F1": 0.6207815698034176,
+          "Precision": 0.6346472019464721,
+          "Recall": 0.6075088503819639
+        }
+      }
+    },
+    {
+      "image": "B075_20231219_DMF050_01.jpg",
+      "metrics": {
+        "granulation": {
+          "IOU": 0.6889805553237401,
+          "F1": 0.8158537446177738,
+          "Precision": 0.7376664156338154,
+          "Recall": 0.9125807317573863
+        }
+      }
+    },
+    {
+      "image": "B076_20231219_DMF050_02.jpg",
+      "metrics": {
+        "granulation": {
+          "IOU": 0.7015134132734044,
+          "F1": 0.8245758250284015,
+          "Precision": 0.8092458303118202,
+          "Recall": 0.8404978440565629
+        }
+      }
+    },
+    {
+      "image": "B077_20231219_DMF052_01.jpg",
+      "metrics": {
+        "granulation": {
+          "IOU": 0.30303030303030304,
+          "F1": 0.4651162790697675,
+          "Precision": 0.9986130374479889,
+          "Recall": 0.3031578947368421
+        }
+      }
+    },
+    {
+      "image": "B078_20231221_DMF038_02.jpg",
+      "metrics": {
+        "granulation": {
+          "IOU": 0.632620996664124,
+          "F1": 0.7749759410870445,
+          "Precision": 0.6861909701639992,
+          "Recall": 0.8901509083336003
+        }
+      }
+    },
+    {
+      "image": "B079_20231221_DMF057_01.jpg",
+      "metrics": {
+        "granulation": {
+          "IOU": 0.6222353703547179,
+          "F1": 0.7671332800722498,
+          "Precision": 0.6455337308546709,
+          "Recall": 0.945176752546435
+        }
+      }
+    },
+    {
+      "image": "B080_20231221_DMF057_02.jpg",
+      "metrics": {
+        "granulation": {
+          "IOU": 0.520430037145522,
+          "F1": 0.6845826830974546,
+          "Precision": 0.5333199181674884,
+          "Recall": 0.9556203239085364
+        }
+      }
+    },
+    {
+      "image": "B081_20231225_DMF034_03.jpg",
+      "metrics": {
+        "granulation": {
+          "IOU": 0.7123304562268804,
+          "F1": 0.8320011521566932,
+          "Precision": 0.9504771306350773,
+          "Recall": 0.7397874247662953
+        }
+      }
+    },
+    {
+      "image": "B082_20231226_DMF049_03.jpg",
+      "metrics": {
+        "granulation": {
+          "IOU": 0.37119473001297537,
+          "F1": 0.5414179647692531,
+          "Precision": 0.9146581406787998,
+          "Recall": 0.3845119933829611
+        }
+      }
+    },
+    {
+      "image": "B083_20231226_DMF057_03.jpg",
+      "metrics": {
+        "granulation": {
+          "IOU": 0.6610580053655615,
+          "F1": 0.7959481285183384,
+          "Precision": 0.6924021279498022,
+          "Recall": 0.9359097278560365
+        }
+      }
+    },
+    {
+      "image": "B086_20231226_DMF059_02.jpg",
+      "metrics": {
+        "granulation": {
+          "IOU": 0.56013456686291,
+          "F1": 0.7180592991913748,
+          "Precision": 0.8799207278623548,
+          "Recall": 0.6064946085228802
+        }
+      }
+    },
+    {
+      "image": "B087_20231226_DMF059_03.jpg",
+      "metrics": {
+        "granulation": {
+          "IOU": 0.6699803881788057,
+          "F1": 0.8023811452174617,
+          "Precision": 0.7394525200126887,
+          "Recall": 0.8770167090848733
+        }
+      }
+    },
+    {
+      "image": "B088_20240102_DMF057_04.jpg",
+      "metrics": {
+        "granulation": {
+          "IOU": 0.7382937109746787,
+          "F1": 0.8494464500601684,
+          "Precision": 0.7418317482003047,
+          "Recall": 0.9935815328313041
+        }
+      }
+    },
+    {
+      "image": "B089_20240104_DMF066_01.jpg",
+      "metrics": {
+        "granulation": {
+          "IOU": 0.8735905632790623,
+          "F1": 0.9325309172673765,
+          "Precision": 0.9009289903778576,
+          "Recall": 0.9664304415171412
+        }
+      }
+    },
+    {
+      "image": "B090_20240104_DMF066_02.jpg",
+      "metrics": {
+        "granulation": {
+          "IOU": 0.7818774985066397,
+          "F1": 0.8775883854663608,
+          "Precision": 0.8157890531362365,
+          "Recall": 0.949518247089022
+        }
+      }
+    },
+    {
+      "image": "B091_20240104_DMF062_01.jpg",
+      "metrics": {
+        "granulation": {
+          "IOU": 0.6577088452088452,
+          "F1": 0.7935155164427976,
+          "Precision": 0.8298779306335982,
+          "Recall": 0.7602058927937522
+        }
+      }
+    },
+    {
+      "image": "B092_20240104_DMF056_02.jpg",
+      "metrics": {
+        "granulation": {
+          "IOU": 0.695142378559464,
+          "F1": 0.8201581027667983,
+          "Precision": 0.7010468712824173,
+          "Recall": 0.9880289718999397
+        }
+      }
+    },
+    {
+      "image": "B093_20240104_DMF064_01.jpg",
+      "metrics": {
+        "granulation": {
+          "IOU": 0.11812986614505427,
+          "F1": 0.21129900867835213,
+          "Precision": 0.11928275434723674,
+          "Recall": 0.9243697478991597
+        }
+      }
+    },
+    {
+      "image": "B094_20240104_DMF062_02.jpg",
+      "metrics": {
+        "granulation": {
+          "IOU": 0.7553398602182164,
+          "F1": 0.8606195043327004,
+          "Precision": 0.7607741899078816,
+          "Recall": 0.9906317162328477
+        }
+      }
+    },
+    {
+      "image": "B096_20240109_DMF065_01.jpg",
+      "metrics": {
+        "granulation": {
+          "IOU": 0.740513519654624,
+          "F1": 0.8509138381201045,
+          "Precision": 0.966273812171077,
+          "Recall": 0.7601609423289988
+        }
+      }
+    },
+    {
+      "image": "B097_20240109_DMF065_02.jpg",
+      "metrics": {
+        "granulation": {
+          "IOU": 0.415860964470016,
+          "F1": 0.5874319229157939,
+          "Precision": 0.4163796175317734,
+          "Recall": 0.9970136518771331
+        }
+      }
+    },
+    {
+      "image": "B098_20240109_DMF068_01.jpg",
+      "metrics": {
+        "granulation": {
+          "IOU": 0.6185551681325135,
+          "F1": 0.7643300399160339,
+          "Precision": 0.6296495304116182,
+          "Recall": 0.9723033773518757
+        }
+      }
+    },
+    {
+      "image": "B099_20240109_DMF064_02.jpg",
+      "metrics": {
+        "granulation": {
+          "IOU": 0.6683318319547948,
+          "F1": 0.801197722364029,
+          "Precision": 0.6920598128727704,
+          "Recall": 0.9512024554178484
+        }
+      }
+    },
+    {
+      "image": "B100_20240109_DMF062_03.jpg",
+      "metrics": {
+        "granulation": {
+          "IOU": 0.6822855180407392,
+          "F1": 0.8111411656629581,
+          "Precision": 0.6909766754342108,
+          "Recall": 0.9818984956599636
+        }
+      }
+    },
+    {
+      "image": "B101_20240109_DMF062_04.jpg",
+      "metrics": {
+        "granulation": {
+          "IOU": 0.45109730253942026,
+          "F1": 0.6217326732673267,
+          "Precision": 0.5173848562247673,
+          "Recall": 0.7788044152300633
+        }
+      }
+    },
+    {
+      "image": "B102_20240109_DMF057_05.jpg",
+      "metrics": {
+        "granulation": {
+          "IOU": 0.7923331376283419,
+          "F1": 0.8841360135502221,
+          "Precision": 0.8076103456328818,
+          "Recall": 0.9766822000988491
+        }
+      }
+    },
+    {
+      "image": "B103_20240109_DMF066_03.jpg",
+      "metrics": {
+        "granulation": {
+          "IOU": 0.696130766115672,
+          "F1": 0.8208456329223824,
+          "Precision": 0.7410499088824878,
+          "Recall": 0.9198997835129284
+        }
+      }
+    },
+    {
+      "image": "B104_20240123_DMF067_01.jpg",
+      "metrics": {
+        "granulation": {
+          "IOU": 0.6406244430979792,
+          "F1": 0.7809519671525711,
+          "Precision": 0.6975047537739144,
+          "Recall": 0.8870792616720955
+        }
+      }
+    },
+    {
+      "image": "B105_20240123_DMF064_03.jpg",
+      "metrics": {
+        "granulation": {
+          "IOU": 0.3880479654020051,
+          "F1": 0.5591276023226172,
+          "Precision": 0.39009287925696595,
+          "Recall": 0.9866711096301233
+        }
+      }
+    },
+    {
+      "image": "B107_20240125_DMF064_04.jpg",
+      "metrics": {
+        "granulation": {
+          "IOU": 0.24254063089014546,
+          "F1": 0.3903946878845989,
+          "Precision": 0.24254063089014546,
+          "Recall": 1.0
+        }
+      }
+    },
+    {
+      "image": "B108_20240102_DMF064_05.jpg",
+      "metrics": {
+        "granulation": {
+          "IOU": 0.25672853237336773,
+          "F1": 0.4085664099446021,
+          "Precision": 0.2568899310157339,
+          "Recall": 0.9975587226181051
+        }
+      }
+    },
+    {
+      "image": "B110_20231209_DMF060_01.jpg",
+      "metrics": {
+        "granulation": {
+          "IOU": 0.36882429158920627,
+          "F1": 0.5388920898839411,
+          "Precision": 0.4100160741498445,
+          "Recall": 0.785922932255612
+        }
+      }
+    },
+    {
+      "image": "OPDFU 20546108 20250724_125812.jpeg",
+      "metrics": {
+        "granulation": {
+          "IOU": 0.5526746604132561,
+          "F1": 0.7119001481819218,
+          "Precision": 0.5836643147516472,
+          "Recall": 0.9123511796070412
+        }
+      }
+    }
+  ]
+}

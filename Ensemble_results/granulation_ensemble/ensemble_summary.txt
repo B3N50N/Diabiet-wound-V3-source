@@ -1,0 +1,185 @@
+========== Ensemble Model Evaluation Summary ==========
+
+Strategy  : avg
+Threshold : 0.3
+Channels  : 2
+
+Models used:
+  [1] UNet_5L_both  (weight=1.0)
+       D:\Diabiet\Multi-label Experiment 2\V2\Unet5\both_2ch_original_augmented\best_model_weights.keras
+  [2] ResUNet_4L_single  (weight=1.0)
+       D:\Diabiet\Single-label experiment 2\V2\resunet4\granulation_1ch_original_augmented\best_model_weights.keras
+  [3] MedT_5L_both  (weight=1.0)
+       D:\Diabiet\Multi-label Experiment 2\V2\MedT_LoGo_d5\MedT_LoGo_d5_both_2ch_original_augmented\best_model_weights.h5
+  [4] Unext_5L_single  (weight=1.0)
+       D:\Diabiet\Single-label experiment 2\V2\unext5\UNeXt_granulation_1ch_original_augmented\best_model_weights.keras
+  [5] UNetPP_4L_both  (weight=1.0)
+       D:\Diabiet\Multi-label Experiment 2\V2\UnetPP4\both_2ch_original_augmented_unetpp\best_model_weights.keras
+  [6] DeeplabV3_both  (weight=1.0)
+       D:\Diabiet\Multi-label Experiment 2\V2\Deeplabv3\both_2ch_original_augmented\best_model_weights.keras
+
+--- Average Metrics ---
+
+[granulation]
+  IOU: 0.5757
+  F1: 0.7116
+  Precision: 0.6615
+  Recall: 0.8697
+
+--- Per-Image Results ---
+
+12F01B 2230910  20230804.jpeg:
+  [granulation] IOU=0.6540  F1=0.7908  Prec=0.6796  Rec=0.9455
+
+12F01B 2230910 20230630.jpeg:
+  [granulation] IOU=0.9247  F1=0.9609  Prec=0.9274  Rec=0.9968
+
+12F09C 20546108  20250402_091354.jpeg:
+  [granulation] IOU=0.4415  F1=0.6125  Prec=0.4415  Rec=1.0000
+
+12F09C 20546108 20250506.jpeg:
+  [granulation] IOU=0.6560  F1=0.7923  Prec=0.6560  Rec=1.0000
+
+12F19B  9663962 20220412.jpeg:
+  [granulation] IOU=0.4752  F1=0.6442  Prec=0.4781  Rec=0.9872
+
+12F19B 9663962 20220317.jpeg:
+  [granulation] IOU=0.2869  F1=0.4459  Prec=0.2869  Rec=1.0000
+
+12F21B 2230910  20230517.jpeg:
+  [granulation] IOU=0.8548  F1=0.9217  Prec=0.8627  Rec=0.9894
+
+12F23B 9663962 20201005.jpeg:
+  [granulation] IOU=0.1993  F1=0.3323  Prec=0.2002  Rec=0.9760
+
+A_20230706_017.jpg:
+  [granulation] IOU=0.5469  F1=0.7071  Prec=0.8632  Rec=0.5988
+
+B013_20230720_DMF022_02_merged_GT_edited_H.jpeg:
+  [granulation] IOU=0.2963  F1=0.4571  Prec=0.3675  Rec=0.6044
+
+B015_20230803_DMF022_04.jpg:
+  [granulation] IOU=0.5433  F1=0.7040  Prec=0.8993  Rec=0.5784
+
+B015_20230803_DMF022_04_GT_M.jpeg:
+  [granulation] IOU=0.6032  F1=0.7525  Prec=0.7206  Rec=0.7874
+
+B023_20230829_DMF029_04.jpg:
+  [granulation] IOU=0.8934  F1=0.9437  Prec=0.9310  Rec=0.9567
+
+B033_20231024_DMF037_02.jpg:
+  [granulation] IOU=0.6131  F1=0.7601  Prec=0.6426  Rec=0.9303
+
+B069_20231219_DMF045_02.jpg:
+  [granulation] IOU=0.5774  F1=0.7321  Prec=0.5947  Rec=0.9518
+
+B070_20231219_DMF046_03.jpg:
+  [granulation] IOU=0.6424  F1=0.7822  Prec=0.6639  Rec=0.9519
+
+B071_20231219_DMF059_01.jpg:
+  [granulation] IOU=0.4661  F1=0.6358  Prec=0.7839  Rec=0.5348
+
+B072_20231219_DMF048_01.jpg:
+  [granulation] IOU=0.7631  F1=0.8656  Prec=0.7926  Rec=0.9535
+
+B073_20231219_DMF048_02.jpg:
+  [granulation] IOU=0.4726  F1=0.6419  Prec=0.4726  Rec=1.0000
+
+B074_20231219_DMF053_01.jpg:
+  [granulation] IOU=0.4501  F1=0.6208  Prec=0.6346  Rec=0.6075
+
+B075_20231219_DMF050_01.jpg:
+  [granulation] IOU=0.6890  F1=0.8159  Prec=0.7377  Rec=0.9126
+
+B076_20231219_DMF050_02.jpg:
+  [granulation] IOU=0.7015  F1=0.8246  Prec=0.8092  Rec=0.8405
+
+B077_20231219_DMF052_01.jpg:
+  [granulation] IOU=0.3030  F1=0.4651  Prec=0.9986  Rec=0.3032
+
+B078_20231221_DMF038_02.jpg:
+  [granulation] IOU=0.6326  F1=0.7750  Prec=0.6862  Rec=0.8902
+
+B079_20231221_DMF057_01.jpg:
+  [granulation] IOU=0.6222  F1=0.7671  Prec=0.6455  Rec=0.9452
+
+B080_20231221_DMF057_02.jpg:
+  [granulation] IOU=0.5204  F1=0.6846  Prec=0.5333  Rec=0.9556
+
+B081_20231225_DMF034_03.jpg:
+  [granulation] IOU=0.7123  F1=0.8320  Prec=0.9505  Rec=0.7398
+
+B082_20231226_DMF049_03.jpg:
+  [granulation] IOU=0.3712  F1=0.5414  Prec=0.9147  Rec=0.3845
+
+B083_20231226_DMF057_03.jpg:
+  [granulation] IOU=0.6611  F1=0.7959  Prec=0.6924  Rec=0.9359
+
+B086_20231226_DMF059_02.jpg:
+  [granulation] IOU=0.5601  F1=0.7181  Prec=0.8799  Rec=0.6065
+
+B087_20231226_DMF059_03.jpg:
+  [granulation] IOU=0.6700  F1=0.8024  Prec=0.7395  Rec=0.8770
+
+B088_20240102_DMF057_04.jpg:
+  [granulation] IOU=0.7383  F1=0.8494  Prec=0.7418  Rec=0.9936
+
+B089_20240104_DMF066_01.jpg:
+  [granulation] IOU=0.8736  F1=0.9325  Prec=0.9009  Rec=0.9664
+
+B090_20240104_DMF066_02.jpg:
+  [granulation] IOU=0.7819  F1=0.8776  Prec=0.8158  Rec=0.9495
+
+B091_20240104_DMF062_01.jpg:
+  [granulation] IOU=0.6577  F1=0.7935  Prec=0.8299  Rec=0.7602
+
+B092_20240104_DMF056_02.jpg:
+  [granulation] IOU=0.6951  F1=0.8202  Prec=0.7010  Rec=0.9880
+
+B093_20240104_DMF064_01.jpg:
+  [granulation] IOU=0.1181  F1=0.2113  Prec=0.1193  Rec=0.9244
+
+B094_20240104_DMF062_02.jpg:
+  [granulation] IOU=0.7553  F1=0.8606  Prec=0.7608  Rec=0.9906
+
+B096_20240109_DMF065_01.jpg:
+  [granulation] IOU=0.7405  F1=0.8509  Prec=0.9663  Rec=0.7602
+
+B097_20240109_DMF065_02.jpg:
+  [granulation] IOU=0.4159  F1=0.5874  Prec=0.4164  Rec=0.9970
+
+B098_20240109_DMF068_01.jpg:
+  [granulation] IOU=0.6186  F1=0.7643  Prec=0.6296  Rec=0.9723
+
+B099_20240109_DMF064_02.jpg:
+  [granulation] IOU=0.6683  F1=0.8012  Prec=0.6921  Rec=0.9512
+
+B100_20240109_DMF062_03.jpg:
+  [granulation] IOU=0.6823  F1=0.8111  Prec=0.6910  Rec=0.9819
+
+B101_20240109_DMF062_04.jpg:
+  [granulation] IOU=0.4511  F1=0.6217  Prec=0.5174  Rec=0.7788
+
+B102_20240109_DMF057_05.jpg:
+  [granulation] IOU=0.7923  F1=0.8841  Prec=0.8076  Rec=0.9767
+
+B103_20240109_DMF066_03.jpg:
+  [granulation] IOU=0.6961  F1=0.8208  Prec=0.7410  Rec=0.9199
+
+B104_20240123_DMF067_01.jpg:
+  [granulation] IOU=0.6406  F1=0.7810  Prec=0.6975  Rec=0.8871
+
+B105_20240123_DMF064_03.jpg:
+  [granulation] IOU=0.3880  F1=0.5591  Prec=0.3901  Rec=0.9867
+
+B107_20240125_DMF064_04.jpg:
+  [granulation] IOU=0.2425  F1=0.3904  Prec=0.2425  Rec=1.0000
+
+B108_20240102_DMF064_05.jpg:
+  [granulation] IOU=0.2567  F1=0.4086  Prec=0.2569  Rec=0.9976
+
+B110_20231209_DMF060_01.jpg:
+  [granulation] IOU=0.3688  F1=0.5389  Prec=0.4100  Rec=0.7859
+
+OPDFU 20546108 20250724_125812.jpeg:
+  [granulation] IOU=0.5527  F1=0.7119  Prec=0.5837  Rec=0.9124

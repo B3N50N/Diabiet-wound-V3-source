@@ -1,0 +1,185 @@
+========== Ensemble Model Evaluation Summary ==========
+
+Strategy  : avg
+Threshold : 0.3
+Channels  : 2
+
+Models used:
+  [1] UNet_5L_both  (weight=1.0)
+       D:\Diabiet\Multi-label Experiment 2\V2\Unet5\both_2ch_original_augmented\best_model_weights.keras
+  [2] ResUNet_5L_single  (weight=1.0)
+       D:\Diabiet\Single-label experiment 2\V2\resunet5\wound_bed_1ch_original_augmented\best_model_weights.keras
+  [3] MedT_4L_single  (weight=1.0)
+       D:\Diabiet\Single-label experiment 2\V2\MedT_LoGo_d4\MedT_LoGo_d4_wound_bed_1ch_original_augmented\best_model_weights.keras
+  [4] Unext_5L_single  (weight=1.0)
+       D:\Diabiet\Single-label experiment 2\V2\unext5\UNeXt_wound_bed_1ch_original_augmented\best_model_weights.keras
+  [5] UnetPP_5L_both  (weight=1.0)
+       D:\Diabiet\Multi-label Experiment 2\V2\UnetPP5\both_2ch_original_augmented_unetpp\best_model_weights.keras
+  [6] DeeplabV3_single  (weight=1.0)
+       D:\Diabiet\Single-label experiment 2\V2\Deeplabv3\wound_bed_1ch_original_augmented\best_model_weights.keras
+
+--- Average Metrics ---
+
+[wound_bed]
+  IOU: 0.7842
+  F1: 0.8709
+  Precision: 0.8079
+  Recall: 0.9654
+
+--- Per-Image Results ---
+
+12F01B 2230910  20230804.jpeg:
+  [wound_bed] IOU=0.5843  F1=0.7376  Prec=0.6644  Rec=0.8289
+
+12F01B 2230910 20230630.jpeg:
+  [wound_bed] IOU=0.8165  F1=0.8990  Prec=0.8593  Rec=0.9425
+
+12F09C 20546108  20250402_091354.jpeg:
+  [wound_bed] IOU=0.5837  F1=0.7371  Prec=0.5839  Rec=0.9994
+
+12F09C 20546108 20250506.jpeg:
+  [wound_bed] IOU=0.8700  F1=0.9305  Prec=0.8715  Rec=0.9979
+
+12F19B  9663962 20220412.jpeg:
+  [wound_bed] IOU=0.7342  F1=0.8467  Prec=0.7657  Rec=0.9469
+
+12F19B 9663962 20220317.jpeg:
+  [wound_bed] IOU=0.6783  F1=0.8084  Prec=0.6807  Rec=0.9950
+
+12F21B 2230910  20230517.jpeg:
+  [wound_bed] IOU=0.9325  F1=0.9651  Prec=0.9688  Rec=0.9614
+
+12F23B 9663962 20201005.jpeg:
+  [wound_bed] IOU=0.2571  F1=0.4091  Prec=0.2585  Rec=0.9804
+
+A_20230706_017.jpg:
+  [wound_bed] IOU=0.8773  F1=0.9346  Prec=0.8889  Rec=0.9854
+
+B013_20230720_DMF022_02_merged_GT_edited_H.jpeg:
+  [wound_bed] IOU=0.8968  F1=0.9456  Prec=0.9014  Rec=0.9943
+
+B015_20230803_DMF022_04.jpg:
+  [wound_bed] IOU=0.9088  F1=0.9522  Prec=0.9151  Rec=0.9925
+
+B015_20230803_DMF022_04_GT_M.jpeg:
+  [wound_bed] IOU=0.9045  F1=0.9498  Prec=0.9153  Rec=0.9871
+
+B023_20230829_DMF029_04.jpg:
+  [wound_bed] IOU=0.9362  F1=0.9671  Prec=0.9404  Rec=0.9952
+
+B033_20231024_DMF037_02.jpg:
+  [wound_bed] IOU=0.9308  F1=0.9642  Prec=0.9374  Rec=0.9925
+
+B069_20231219_DMF045_02.jpg:
+  [wound_bed] IOU=0.5256  F1=0.6890  Prec=0.5256  Rec=1.0000
+
+B070_20231219_DMF046_03.jpg:
+  [wound_bed] IOU=0.5969  F1=0.7476  Prec=0.5969  Rec=1.0000
+
+B071_20231219_DMF059_01.jpg:
+  [wound_bed] IOU=0.5093  F1=0.6749  Prec=0.8996  Rec=0.5400
+
+B072_20231219_DMF048_01.jpg:
+  [wound_bed] IOU=0.8438  F1=0.9153  Prec=0.8821  Rec=0.9510
+
+B073_20231219_DMF048_02.jpg:
+  [wound_bed] IOU=0.9382  F1=0.9681  Prec=0.9581  Rec=0.9783
+
+B074_20231219_DMF053_01.jpg:
+  [wound_bed] IOU=0.5443  F1=0.7049  Prec=0.5641  Rec=0.9394
+
+B075_20231219_DMF050_01.jpg:
+  [wound_bed] IOU=0.8938  F1=0.9439  Prec=0.8990  Rec=0.9936
+
+B076_20231219_DMF050_02.jpg:
+  [wound_bed] IOU=0.7859  F1=0.8801  Prec=0.7909  Rec=0.9920
+
+B077_20231219_DMF052_01.jpg:
+  [wound_bed] IOU=0.8619  F1=0.9258  Prec=0.8752  Rec=0.9826
+
+B078_20231221_DMF038_02.jpg:
+  [wound_bed] IOU=0.9244  F1=0.9607  Prec=0.9279  Rec=0.9959
+
+B079_20231221_DMF057_01.jpg:
+  [wound_bed] IOU=0.8592  F1=0.9243  Prec=0.8597  Rec=0.9994
+
+B080_20231221_DMF057_02.jpg:
+  [wound_bed] IOU=0.8615  F1=0.9256  Prec=0.8621  Rec=0.9992
+
+B081_20231225_DMF034_03.jpg:
+  [wound_bed] IOU=0.8582  F1=0.9237  Prec=0.8639  Rec=0.9924
+
+B082_20231226_DMF049_03.jpg:
+  [wound_bed] IOU=0.7554  F1=0.8607  Prec=0.7821  Rec=0.9568
+
+B083_20231226_DMF057_03.jpg:
+  [wound_bed] IOU=0.8749  F1=0.9333  Prec=0.8789  Rec=0.9948
+
+B086_20231226_DMF059_02.jpg:
+  [wound_bed] IOU=0.9445  F1=0.9715  Prec=0.9670  Rec=0.9760
+
+B087_20231226_DMF059_03.jpg:
+  [wound_bed] IOU=0.8922  F1=0.9430  Prec=0.8968  Rec=0.9942
+
+B088_20240102_DMF057_04.jpg:
+  [wound_bed] IOU=0.9034  F1=0.9492  Prec=0.9060  Rec=0.9967
+
+B089_20240104_DMF066_01.jpg:
+  [wound_bed] IOU=0.9534  F1=0.9762  Prec=0.9613  Rec=0.9915
+
+B090_20240104_DMF066_02.jpg:
+  [wound_bed] IOU=0.9571  F1=0.9781  Prec=0.9715  Rec=0.9848
+
+B091_20240104_DMF062_01.jpg:
+  [wound_bed] IOU=0.6278  F1=0.7713  Prec=0.6370  Rec=0.9775
+
+B092_20240104_DMF056_02.jpg:
+  [wound_bed] IOU=0.7308  F1=0.8445  Prec=0.7325  Rec=0.9969
+
+B093_20240104_DMF064_01.jpg:
+  [wound_bed] IOU=0.6685  F1=0.8013  Prec=0.7561  Rec=0.8523
+
+B094_20240104_DMF062_02.jpg:
+  [wound_bed] IOU=0.9234  F1=0.9602  Prec=0.9417  Rec=0.9793
+
+B096_20240109_DMF065_01.jpg:
+  [wound_bed] IOU=0.7459  F1=0.8544  Prec=0.7459  Rec=0.9999
+
+B097_20240109_DMF065_02.jpg:
+  [wound_bed] IOU=0.6535  F1=0.7904  Prec=0.6551  Rec=0.9962
+
+B098_20240109_DMF068_01.jpg:
+  [wound_bed] IOU=0.7697  F1=0.8699  Prec=0.7704  Rec=0.9988
+
+B099_20240109_DMF064_02.jpg:
+  [wound_bed] IOU=0.7811  F1=0.8771  Prec=0.8392  Rec=0.9186
+
+B100_20240109_DMF062_03.jpg:
+  [wound_bed] IOU=0.7104  F1=0.8307  Prec=0.7140  Rec=0.9930
+
+B101_20240109_DMF062_04.jpg:
+  [wound_bed] IOU=0.8296  F1=0.9069  Prec=0.8333  Rec=0.9946
+
+B102_20240109_DMF057_05.jpg:
+  [wound_bed] IOU=0.9092  F1=0.9524  Prec=0.9175  Rec=0.9901
+
+B103_20240109_DMF066_03.jpg:
+  [wound_bed] IOU=0.7873  F1=0.8810  Prec=0.7873  Rec=0.9999
+
+B104_20240123_DMF067_01.jpg:
+  [wound_bed] IOU=0.8041  F1=0.8914  Prec=0.8323  Rec=0.9596
+
+B105_20240123_DMF064_03.jpg:
+  [wound_bed] IOU=0.6898  F1=0.8164  Prec=0.7606  Rec=0.8811
+
+B107_20240125_DMF064_04.jpg:
+  [wound_bed] IOU=0.7043  F1=0.8265  Prec=0.7135  Rec=0.9821
+
+B108_20240102_DMF064_05.jpg:
+  [wound_bed] IOU=0.7473  F1=0.8554  Prec=0.7886  Rec=0.9345
+
+B110_20231209_DMF060_01.jpg:
+  [wound_bed] IOU=0.7980  F1=0.8877  Prec=0.8301  Rec=0.9538
+
+OPDFU 20546108 20250724_125812.jpeg:
+  [wound_bed] IOU=0.7007  F1=0.8240  Prec=0.7381  Rec=0.9326
