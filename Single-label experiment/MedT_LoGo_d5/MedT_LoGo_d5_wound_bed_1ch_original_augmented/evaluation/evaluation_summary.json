@@ -1,0 +1,18 @@
+{
+  "model_type": "MedT-LoGo",
+  "evaluation_mode": "single_channel",
+  "class_name": "wound_bed",
+  "threshold": 0.3,
+  "model_complexity": {
+    "parameters_m": 15.803025,
+    "flops_g_approx": 65.456308224,
+    "inference_time_ms": 112.2880744934082
+  },
+  "total_images": 52,
+  "avg_metrics": {
+    "IOU": 0.7434162102960437,
+    "F1": 0.8396662320840595,
+    "Precision": 0.7995357564878766,
+    "Recall": 0.9183884164088473
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "model_type": "DeepLabV3",
+  "backbone": "ResNet50",
+  "model_path": "D:\\Diabiet\\Single-label experiment 2\\V2/Deeplabv3\\granulation_1ch_original_augmented\\best_model_weights.keras",
+  "output_channels": 1,
+  "threshold": 0.3,
+  "prediction_mode": "single_channel",
+  "total_images": 43,
+  "success": 43,
+  "failed": 0,
+  "input_size": [
+    1024,
+    1024
+  ],
+  "class_mapping": {
+    "0": "granulation"
+  }
+}

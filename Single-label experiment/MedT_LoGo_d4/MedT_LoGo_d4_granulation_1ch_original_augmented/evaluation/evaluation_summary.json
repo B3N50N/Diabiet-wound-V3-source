@@ -1,0 +1,18 @@
+{
+  "model_type": "MedT-LoGo",
+  "evaluation_mode": "single_channel",
+  "class_name": "granulation",
+  "threshold": 0.3,
+  "model_complexity": {
+    "parameters_m": 3.975313,
+    "flops_g_approx": 49.752834048,
+    "inference_time_ms": 112.7251648902893
+  },
+  "total_images": 52,
+  "avg_metrics": {
+    "IOU": 0.5216978358984747,
+    "F1": 0.65853613812339,
+    "Precision": 0.6022961130165416,
+    "Recall": 0.8282264344791723
+  }
+}

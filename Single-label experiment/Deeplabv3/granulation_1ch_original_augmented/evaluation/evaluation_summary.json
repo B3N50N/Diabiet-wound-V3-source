@@ -1,0 +1,20 @@
+{
+  "model_type": "DeepLabV3",
+  "backbone": "ResNet50",
+  "evaluation_mode": "single_channel",
+  "label_class": "wound_bed",
+  "threshold": 0.3,
+  "model_complexity": {
+    "parameters_m": 16.525441,
+    "flops_g": 349.039460352,
+    "inference_time_ms": 69.23801898956299
+  },
+  "total_images": 52,
+  "avg_metrics": {
+    "IOU": 0.5069003270500292,
+    "Dice": 0.6260415556585452,
+    "F1": 0.6260415556585452,
+    "Precision": 0.908999692700063,
+    "Recall": 0.5448542773125181
+  }
+}

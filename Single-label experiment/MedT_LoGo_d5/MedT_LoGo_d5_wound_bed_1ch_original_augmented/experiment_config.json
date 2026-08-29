@@ -1,0 +1,29 @@
+{
+  "model_type": "MedT (FULL): Gated Axial-Attention + LoGo (Local-Global)",
+  "attention": "Gated axial attention (relative pos encoding + 4 learnable gates G_Q,G_K,G_V1,G_V2)",
+  "architecture": "Dual-branch LoGo: global (downsampled whole image) + local (shared U-Net over patches), fused by addition",
+  "depth": 5,
+  "n_axial_blocks": 1,
+  "num_heads": 4,
+  "base_filters": 32,
+  "global_downsample": 4,
+  "patch_grid": [
+    4,
+    4
+  ],
+  "target": "wound_bed",
+  "output_channels": 1,
+  "class_names": [
+    "Wound_Bed"
+  ],
+  "input_size": [
+    1024,
+    1024
+  ],
+  "train_samples": 512,
+  "val_samples": 41,
+  "batch_size": 4,
+  "loss_function": "Combined (BCE + Dice)",
+  "optimizer": "Adam",
+  "learning_rate": 0.0001
+}
